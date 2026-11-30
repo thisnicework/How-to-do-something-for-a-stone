@@ -1,0 +1,6 @@
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+# macOS-only launcher (kept locally)
+*.command
